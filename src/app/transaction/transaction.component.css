@@ -1,0 +1,78 @@
+
+.transactions-page {
+    padding: 20px;
+    }
+    h1{
+    color: #c250c2;
+    color: #0073d1;
+    }
+     
+    .transactions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    }
+     
+    .transaction-search {
+    display: flex;
+    gap: 10px;
+    }
+     
+    .transaction-search input {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 4px;
+    }
+    .transaction-search button {
+    background-color: #0073d1;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    }
+
+    .transaction-search button:hover {
+        background-color: #005fa3; /* darker blue on hover */
+    }
+     
+    .transactions-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    }
+     
+    .transactions-table th,
+    .transactions-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    }
+     
+    .transactions-table th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+    }
+     
+    .transactions-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+    }
+     
+    .transactions-table tr:hover {
+    background-color: #e9e9e9;
+    }
+    .transactions-table button {
+    background-color: #0073d1;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    }
+    .transactions-table button:hover {
+        background-color: #005fa3; /* darker blue on hover */
+    }
+    

@@ -7,6 +7,6 @@ bootstrapApplication(AppComponent, {
   ...appConfig,
   providers: [
     ...(appConfig.providers || []),
-    provideAnimations()   // ✅ Enable Angular animations
+    provideAnimations()   //  Enable Angular animations
   ]
 }).catch((err) => console.error(err));

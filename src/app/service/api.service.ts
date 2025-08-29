@@ -157,11 +157,6 @@ export class ApiService {
   }
 
 
-
-
-
-
-
   /**PRODUICTS ENDPOINTS */
   addProduct(formData: any): Observable<any> {
     return this.http.post(`${ApiService.BASE_URL}/products/add`, formData, {

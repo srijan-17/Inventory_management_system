@@ -11,7 +11,7 @@
             <p>Description: {{transaction.description}}</p>
             <p>Total Products: {{transaction.totalProducts}}</p>
             <p>Total Price: {{transaction.totalPrice | currency:'INR'}}</p>
-            <!--<p>Created At: {{transaction.createdAt | date:'short'}}</p>-->
+            <!--<p>Created At: {{transaction.updatedAt | date:'short'}}</p>-->
 
             <div *ngIf="transaction.updatedAt">
                 <p>Updated At: {{transaction.updatedAt | date:'short'}}</p>
@@ -24,7 +24,7 @@
             <p>Name: {{transaction.product.name}}</p>
             <p>SKU: {{transaction.product.sku}}</p>
             <p>Price: {{transaction.product.price | currency:'INR'}}</p>
-            <p>Stock Quantity: {{transaction.product.stockQuantity}}</p>
+            <p>Stock Quantity Left: {{transaction.product.stockQuantity}}</p>
             <p>Description: {{transaction.product.description}}</p>
 
          </div>  

@@ -13,7 +13,7 @@
     width: 500px;
     margin: 8rem auto;
     padding: 20px;
-    border: 1px solid #eee;
+    border: 1px solid #ccc;
     border-radius: 5px;
     font-size: 20px;
     }
@@ -28,13 +28,47 @@
     flex-direction: column;
     }
      
-    .auth-container input {
+    .auth-container input{
     margin-bottom: 10px;
     padding: 10px;
     font-size: 18px;
     border: 1px solid #ccc;
     border-radius: 5px;
     }
+
+    .auth-container input:focus{
+    border-color: #0073d1;
+    outline: none;
+    }
+    .auth-container select.role-select {
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    color: #6c757d; /* Grey placeholder text */
+    background-color: #fff;
+    appearance: none; /* Remove default browser arrow */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    cursor: pointer;
+    }
+
+/* Dropdown arrow replacement */
+    .auth-container select.role-select:after {
+    content: "▼";
+    float: right;
+    }
+
+/* Make selected value black */
+    .auth-container select.role-select option {
+    color: black;
+    }
+
+.auth-container select.role-select option:first-child {
+  color: #6c757d; /* Placeholder stays grey */
+}
+
     button[type="submit"] {
     width: 100%;
     padding: 12px;
@@ -48,11 +82,11 @@
     }
      
     button[type="submit"]:hover {
-    background-color: #2F4F4F;
+    background-color: #005fa3;
     }
      
     .auth-container button:hover {
-    background-color: #2F4F4F;
+    background-color: #005fa3;
     }
      
     .error-message {

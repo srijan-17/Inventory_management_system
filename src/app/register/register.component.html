@@ -5,34 +5,44 @@
   <form (ngSubmit)="handleSubmit()">
     <input
       type="text"
-      placeholder="Name ..."
+      placeholder="Name "
       [(ngModel)]="formData.name"
       name="name"
       required
     />
     <input
       type="email"
-      placeholder="Email ..."
+      placeholder="Email "
       [(ngModel)]="formData.email"
       name="email"
       required
     />
     <input
       type="password"
-      placeholder="Psssword ..."
+      placeholder="Password "
       [(ngModel)]="formData.password"
       name="password"
       required
     />
     <input
       type="number"
-      placeholder="Phone Number ..."
+      placeholder="Phone Number "
       [(ngModel)]="formData.phoneNumber"
       name="phoneNumber"
       required
     />
+    <select
+      [(ngModel)]="formData.role"
+      name="role"
+      required
+      class="role-select"
+    >
+      <option value="" disabled selected>Select role</option>
+      <option value="MANAGER">Manager</option>
+      <option value="ADMIN">Admin</option>
+    </select>
 
     <button type="submit">Register</button>
   </form>
-  <p>Already have an account?<a routerLink="/login" routerLinkActive="router-link-active" >Login</a></p>
+  <p>Already have an account? <a routerLink="/login" routerLinkActive="router-link-active" >Login</a></p>
 </div>

@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: inventory-frontend-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: inventory-frontend
+  template:
+    metadata:
+      labels:
+        app: inventory-frontend
+    spec:
+      containers:
+      - name: inventory-frontend
+        
+        image: srijan17112001/inventory-frontend
+        ports:
+        - containerPort: 80 
+
+---
+
+# ===================================================================
+#                           FRONTEND SERVICE
+# ===================================================================
+apiVersion: v1
+kind: Service
+metadata:
+  name: inventory-frontend
+spec:
+  selector:
+    app: inventory-frontend
+  ports:
+    - protocol: TCP
+      port: 80 # The port the service will be available on
+      targetPort: 80
+  type: LoadBalancer # Exposes the service outside the cluster (e.g., for user access)

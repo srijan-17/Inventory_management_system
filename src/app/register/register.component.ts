@@ -20,7 +20,8 @@ export class RegisterComponent {
     email: '',
     name: '',
     phoneNumber: '',
-    password: ''
+    password: '',
+    role: "Manager"
   };
   message:string | null = null;
 

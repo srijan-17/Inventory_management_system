@@ -14,7 +14,7 @@
     width: 500px;
     margin: 8rem auto;
     padding: 20px;
-    border: 1px solid #000000;
+    border: 1px solid #ccc;
     border-radius: 5px;
     font-size: 20px;
     }
@@ -51,11 +51,11 @@
     }
      
     button[type="submit"]:hover {
-    background-color: #2F4F4F;
+    background-color: #005fa3;
     }
      
     .auth-container button:hover {
-    background-color: #2F4F4F;
+    background-color: #005fa3;
     }
      
     .error-message {

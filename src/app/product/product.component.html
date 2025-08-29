@@ -20,9 +20,9 @@
       />
       <div class="product-info">
         <h3 class="name">{{ product.name }}</h3>
-        <p class="sku">Sku: {{ product.sku }}</p>
-        <p class="sku">Sku: {{ product.price }}</p>
-        <p class="sku">Sku: {{ product.stockQuantity }}</p>
+        <p class="sku">SKU: {{ product.sku }}</p>
+        <p class="sku">Price: {{ product.price }}</p>
+        <p class="sku">Quantity: {{ product.stockQuantity }}</p>
       </div>
 
       <!-- PRODUCT ACTIONS -->
@@ -37,7 +37,7 @@
     </div>
   </div>
 
-  <!-- PAGONATIOOPN COMPONETN IN USE -->
+  <!-- PAGINATION COMPONENT IN USE -->
   <app-pagination
     [currentPage]="currentPage"
     [totalPages]="totalPages"
